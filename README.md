@@ -45,7 +45,7 @@ A responsive clone of the Myntra home page built with **HTML5**, **CSS3**, and *
 
 ## 🖥️ Run Locally
 ```bash
-git clone [https://github.com/siddharthjohare/01-myntra-clone-js.git](https://github.com/siddharthjohare/01-myntra-clone-js.git)
+git clone https://github.com/siddharthjohare/01-myntra-clone-js.git
 cd 01-myntra-clone-js
 ```
 Open `index.html` in your browser (or use the **Live Server** extension in VS Code).
