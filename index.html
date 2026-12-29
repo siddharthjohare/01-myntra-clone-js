@@ -36,10 +36,10 @@
       <ul>
         <li><i class="fa-solid fa-user"></i>
           <span>Profile</span>
-        <li><i class="fa-solid fa-heart"></i>
-          <span>Wishlist</span>
-        <li><i class="fa-solid fa-bag-shopping"></i>
-          <span>Bag</span>
+        <li id="wishlistBtn" class="badge-wrap"><i class="fa-solid fa-heart"></i>
+          <span>Wishlist</span><b class="badge" id="wishCount">0</b>
+        <li id="bagBtn" class="badge-wrap"><i class="fa-solid fa-bag-shopping"></i>
+          <span>Bag</span><b class="badge" id="bagCount">0</b>
       </ul>
       
       
@@ -129,6 +129,10 @@
                             <div class="shop-category-item"><a href=""><img src="images/83.jpg" alt=""></a></div>
                              <div class="shop-category-item"><a href=""><img src="images/84.jpg" alt=""></a></div>
   </div>
+</section>
+<section class="products-section">
+  <h2 class="products-title">TRENDING PRODUCTS</h2>
+  <div class="products-grid" id="productsGrid"></div>
 </section>
 <section>
   <div class="myntraBanner-full">
@@ -238,6 +242,13 @@
 </footer>
 </footer>
   </footer>
+<!-- Bag drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="bag-drawer" id="bagDrawer">
+  <div class="bag-head"><h3>My Bag</h3><button id="closeBag">&times;</button></div>
+  <div id="bagItems"></div>
+  <div class="bag-total">Total: <b id="bagTotal">₹0</b></div>
+</aside>
 <script src="index.js"></script>
 </body>
 </html>

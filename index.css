@@ -354,3 +354,35 @@ body {
         text-align: left;
     }
 }
+
+/* ===== Products, Bag & Wishlist ===== */
+.badge-wrap{position:relative;cursor:pointer}
+.badge{position:absolute;top:-6px;right:-4px;background:#ff3f6c;color:#fff;font-size:11px;min-width:16px;height:16px;border-radius:8px;display:none;align-items:center;justify-content:center;padding:0 4px}
+.products-section{padding:20px 40px}
+.products-title{letter-spacing:2px;font-size:22px;color:#3e4152;margin:10px 0 20px}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}
+.product-card{border:1px solid #eee;border-radius:6px;overflow:hidden;position:relative;background:#fff}
+.product-card img{width:100%;height:240px;object-fit:cover;display:block}
+.product-info{padding:10px}
+.product-info h4{font-size:15px;color:#282c3f;margin:0 0 4px}
+.product-info .price{font-weight:700;color:#282c3f;margin:0 0 8px}
+.add-bag{width:100%;padding:9px;border:0;background:#ff3f6c;color:#fff;font-weight:700;cursor:pointer;border-radius:4px}
+.add-bag:hover{background:#e0245a}
+.wish-btn{position:absolute;top:8px;right:8px;background:#fff;border:0;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:16px;color:#bbb}
+.wish-btn.active{color:#ff3f6c}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:99}
+.overlay.show{display:block}
+.bag-drawer{position:fixed;top:0;right:-380px;width:360px;max-width:90vw;height:100%;background:#fff;z-index:100;transition:right .3s;display:flex;flex-direction:column;padding:16px;box-sizing:border-box}
+.bag-drawer.open{right:0}
+.bag-head{display:flex;justify-content:space-between;align-items:center}
+.bag-head button{font-size:26px;background:none;border:0;cursor:pointer}
+#bagItems{flex:1;overflow-y:auto}
+.bag-item{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #eee}
+.bag-item img{width:64px;height:80px;object-fit:cover;border-radius:4px}
+.bag-item .meta{flex:1;font-size:14px}
+.qty button{width:24px;height:24px;border:1px solid #ccc;background:#fff;cursor:pointer}
+.qty span{margin:0 8px}
+.remove-btn{background:none;border:0;color:#ff3f6c;cursor:pointer;font-size:12px;margin-left:8px}
+.bag-total{font-size:18px;padding-top:12px;border-top:2px solid #eee}
+.empty-msg{text-align:center;color:#888;margin-top:40px}
+@media (max-width:768px){.products-section{padding:16px}}
